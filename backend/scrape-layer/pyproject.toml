@@ -1,0 +1,16 @@
+[project]
+name = "scrape-layer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.13.2",
+    "beautifulsoup4>=4.14.2",
+    "extruct>=0.18.0",
+    "fastapi[standard]>=0.120.2",
+    "lxml>=6.0.2",
+    "python-dotenv>=1.2.1",
+    "readability-lxml>=0.8.4.1",
+    "requests>=2.32.5",
+]
